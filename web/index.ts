@@ -19,9 +19,9 @@
  * Why a separate file: each place is its own module repo. Used by: src/app.ts (SwimmingView).
  */
 
-import { PlaceView } from '../../src/modules/venue/view';
-import type { Draw } from '../../src/modules/venue/set';
-import { sport, rect, line, listener, boxStands, type Size } from '../../src/modules/venue/sport';
+import { PlaceView } from '../../../../src/modules/venue/view';
+import type { Draw } from '../../../../src/modules/venue/set';
+import { sport, rect, line, listener, boxStands, type Size } from '../../../../src/modules/venue/sport';
 
 /** The size of the place: drawing half sizes, centre and real metres. */
 const S: Size = { A: 12, B: 6.4, ZC: 10, real: [30, 16] };
