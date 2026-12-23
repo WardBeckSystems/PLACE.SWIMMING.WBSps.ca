@@ -39,11 +39,11 @@ const home = (positionIndex: number): [number, number] => {
 
 /** The SWIMMING place. Why: the venue kit draws and pans from it. */
 export const SWIMMING = sport(SIZE, {
-  key: 'swimming', name: 'SWIMMING', camY: 11, z0: 8, hmax: 3, r: 0.36,
+  key: 'swimming', name: 'SWIMMING', cameraHeight: 11, cameraDepth: 8, hmax: 3, radius: 0.36,
   fit: [[-SIZE.A * 1.15, 0, SIZE.ZC], [SIZE.A * 1.15, 0, SIZE.ZC], [0, 4, SIZE.ZC + SIZE.B * 1.4], [0, 0, SIZE.ZC - SIZE.B * 1.3]],
   home,
   drawFloor: (draw: Draw) => {
-    const { poly: polygon } = draw;
+    const { polygon: polygon } = draw;
     // The stands along the long sides, the tiled deck, the pool.
     boxStands(draw, SIZE, 1.08, 1.4, 5, 0.6);
     polygon(rect(0, SIZE.ZC, 2 * SIZE.A * 1.04, 2 * SIZE.B * 1.04), '#d9dde0');
