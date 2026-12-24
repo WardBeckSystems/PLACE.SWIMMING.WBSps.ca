@@ -21,12 +21,12 @@
 
 import { PlaceView } from '../../../../src/modules/venue/view';
 import type { Draw } from '../../../../src/modules/venue/set';
-import { sport, rect, line, listener, boxStands, type Size } from '../../../../src/modules/venue/sport';
+import { sport, rectangle, line, listener, boxStands, type Size } from '../../../../src/modules/venue/sport';
 
 /** The size of the place: drawing half sizes, centre and real metres. */
-const SIZE: Size = { A: 12, B: 6.4, ZC: 10, real: [30, 16] };
+const SIZE: Size = { halfAcross: 12, halfAhead: 6.4, centreAhead: 10, real: [30, 16] };
 /** The pool: 50 × 25 m (drawing metres, 30 m = 12), eight lanes of 2.5 m, with one more lane width on each side. */
-const SCALE = SIZE.A / 30, POOL_HALF_LENGTH = 25 * SCALE, POOL_HALF_WIDTH = 12.5 * SCALE, LANE = 2.5 * SCALE;
+const SCALE = SIZE.halfAcross / 30, POOL_HALF_LENGTH = 25 * SCALE, POOL_HALF_WIDTH = 12.5 * SCALE, LANE = 2.5 * SCALE;
 /** How far along its lane each swimmer is at the start (pan across). */
 const RACE = [0.1, -0.05, 0.2, 0, 0.15, -0.1, 0.05, 0.12];
 /** Gives home position `positionIndex`: the swimmers, the starter, then the stands. */
@@ -40,34 +40,34 @@ const home = (positionIndex: number): [number, number] => {
 /** The SWIMMING place. Why: the venue kit draws and pans from it. */
 export const SWIMMING = sport(SIZE, {
   key: 'swimming', name: 'SWIMMING', cameraHeight: 11, cameraDepth: 8, hmax: 3, radius: 0.36,
-  fit: [[-SIZE.A * 1.15, 0, SIZE.ZC], [SIZE.A * 1.15, 0, SIZE.ZC], [0, 4, SIZE.ZC + SIZE.B * 1.4], [0, 0, SIZE.ZC - SIZE.B * 1.3]],
+  fit: [[-SIZE.halfAcross * 1.15, 0, SIZE.centreAhead], [SIZE.halfAcross * 1.15, 0, SIZE.centreAhead], [0, 4, SIZE.centreAhead + SIZE.halfAhead * 1.4], [0, 0, SIZE.centreAhead - SIZE.halfAhead * 1.3]],
   home,
   drawFloor: (draw: Draw) => {
     const { polygon: polygon } = draw;
     // The stands along the long sides, the tiled deck, the pool.
     boxStands(draw, SIZE, 1.08, 1.4, 5, 0.6);
-    polygon(rect(0, SIZE.ZC, 2 * SIZE.A * 1.04, 2 * SIZE.B * 1.04), '#d9dde0');
-    polygon(rect(0, SIZE.ZC, 2 * POOL_HALF_LENGTH + 0.3, 2 * POOL_HALF_WIDTH + 0.3), '#f0f2f3', '#aab');
-    polygon(rect(0, SIZE.ZC, 2 * POOL_HALF_LENGTH, 2 * POOL_HALF_WIDTH), '#2a7fb8');
+    polygon(rectangle(0, SIZE.centreAhead, 2 * SIZE.halfAcross * 1.04, 2 * SIZE.halfAhead * 1.04), '#d9dde0');
+    polygon(rectangle(0, SIZE.centreAhead, 2 * POOL_HALF_LENGTH + 0.3, 2 * POOL_HALF_WIDTH + 0.3), '#f0f2f3', '#aab');
+    polygon(rectangle(0, SIZE.centreAhead, 2 * POOL_HALF_LENGTH, 2 * POOL_HALF_WIDTH), '#2a7fb8');
     // The lane lines on the bottom, the lane ropes (red at the ends, blue and white in the middle).
     for (let laneIndex = 0; laneIndex < 10; laneIndex++) {
-      const laneDepth = SIZE.ZC - POOL_HALF_WIDTH + LANE * (laneIndex + 0.5);
+      const laneDepth = SIZE.centreAhead - POOL_HALF_WIDTH + LANE * (laneIndex + 0.5);
       line(draw, [[-POOL_HALF_LENGTH + 2 * SCALE, 0.001, laneDepth], [POOL_HALF_LENGTH - 2 * SCALE, 0.001, laneDepth]], 'rgba(10,30,70,0.45)', 2);
       line(draw, [[-POOL_HALF_LENGTH + 2 * SCALE, 0.001, laneDepth - 0.3 * SCALE], [-POOL_HALF_LENGTH + 2 * SCALE, 0.001, laneDepth + 0.3 * SCALE]], 'rgba(10,30,70,0.45)', 2);
       line(draw, [[POOL_HALF_LENGTH - 2 * SCALE, 0.001, laneDepth - 0.3 * SCALE], [POOL_HALF_LENGTH - 2 * SCALE, 0.001, laneDepth + 0.3 * SCALE]], 'rgba(10,30,70,0.45)', 2);
     }
     for (let ropeIndex = 1; ropeIndex < 10; ropeIndex++) {
-      const ropeDepth = SIZE.ZC - POOL_HALF_WIDTH + LANE * ropeIndex;
+      const ropeDepth = SIZE.centreAhead - POOL_HALF_WIDTH + LANE * ropeIndex;
       line(draw, [[-POOL_HALF_LENGTH, 0.02, ropeDepth], [-POOL_HALF_LENGTH + 5 * SCALE, 0.02, ropeDepth]], '#c8102e', 2);
       line(draw, [[-POOL_HALF_LENGTH + 5 * SCALE, 0.02, ropeDepth], [POOL_HALF_LENGTH - 5 * SCALE, 0.02, ropeDepth]], 'rgba(255,255,255,0.8)', 1.5);
       line(draw, [[POOL_HALF_LENGTH - 5 * SCALE, 0.02, ropeDepth], [POOL_HALF_LENGTH, 0.02, ropeDepth]], '#c8102e', 2);
     }
     // The blocks at the two ends, one for each lane.
     for (let laneIndex = 1; laneIndex <= 8; laneIndex++) {
-      const laneDepth = SIZE.ZC - POOL_HALF_WIDTH + LANE * (laneIndex + 0.5);
-      for (const blockAcross of [-POOL_HALF_LENGTH - 0.15, POOL_HALF_LENGTH + 0.15]) polygon(rect(blockAcross, laneDepth, 0.3, 0.3, 0.35), '#eee', '#888');
+      const laneDepth = SIZE.centreAhead - POOL_HALF_WIDTH + LANE * (laneIndex + 0.5);
+      for (const blockAcross of [-POOL_HALF_LENGTH - 0.15, POOL_HALF_LENGTH + 0.15]) polygon(rectangle(blockAcross, laneDepth, 0.3, 0.3, 0.35), '#eee', '#888');
     }
-    listener(draw, 0, SIZE.ZC, SIZE.ZC + SIZE.B * 1.1, 0.03);
+    listener(draw, 0, SIZE.centreAhead, SIZE.centreAhead + SIZE.halfAhead * 1.1, 0.03);
   },
 }, 1.12, 4);
 
