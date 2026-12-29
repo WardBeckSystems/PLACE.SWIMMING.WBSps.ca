@@ -84,16 +84,16 @@
  },
  "sets": {
   "3f29246b775b": [
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/.github/workflows/links.yml",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/LICENSE",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/NOTICE",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/README.md",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/TEST.md",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/module-interface.json",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/test/golden/swimming.json",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/test/module-test.json",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/test/run.mjs",
-   "Placements.WBSps.ca/Places/PLACE.SWIMMING.WBSps.ca/web/index.ts"
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/.github/workflows/links.yml",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/LICENSE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/NOTICE",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/README.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/TEST.md",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/module-interface.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/test/golden/swimming.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/test/module-test.json",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/test/run.mjs",
+   "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/web/index.ts"
   ]
  }
 }
