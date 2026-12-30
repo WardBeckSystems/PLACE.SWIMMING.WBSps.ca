@@ -10,7 +10,7 @@
  *   how tall it stands        How loud (flat = OFF … +10 decibels).
  *
  * Home positions: eight swimmers in the middle of a race, one in each lane, the starter at the end, then the stands.
- * Drag a swimmer down the lane. The TAP mixes (SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues, /api/swimming) to wbs-swimming-mix.
+ * Drag a swimmer down the lane. The TAP mixes (SUB MODULE - ENGINE.PLACE.WBSps.ca/rust/venues, /api/swimming) to wbs-swimming-mix.
  * The rack, the faces and the hand are the venue kit (src/modules/venue, with sport.ts, the common part of the
  * sports). This file is the place.
  *
