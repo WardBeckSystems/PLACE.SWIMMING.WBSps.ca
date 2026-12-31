@@ -6,84 +6,84 @@
    "unit": "api",
    "status": "skipped",
    "why": "--no-api",
-   "date": "2026-12-26T18:23:36Z",
-   "fingerprint": "9d180da1ba72d86466302220a59a46945b526893d5b1705bfe7e5465d6f796d1",
-   "shellCommit": "e5939b927be67392c8cd1bfc35970b674c0579ad",
-   "moduleCommit": "5a62d0048e12a5b36fd7407491885d3c922dde88",
+   "date": "2026-12-31T19:44:43Z",
+   "fingerprint": "f958521a8646786201763c3a441b19b85911072af15b5ed3746ea6e6da8091f6",
+   "shellCommit": "d7595f9c8616b9f7eef14dcadcb651ff5351822b",
+   "moduleCommit": "73122cd6f0bd66029f347711ddb1c31f2ec7d719",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "3f29246b775b"
+   "dependencies": "1aba8c7a7fb0"
   },
   "checks": {
    "format": 1,
    "unit": "checks",
    "status": "skipped",
    "why": "none listed",
-   "date": "2026-12-26T18:23:36Z",
-   "fingerprint": "9d180da1ba72d86466302220a59a46945b526893d5b1705bfe7e5465d6f796d1",
-   "shellCommit": "e5939b927be67392c8cd1bfc35970b674c0579ad",
-   "moduleCommit": "5a62d0048e12a5b36fd7407491885d3c922dde88",
+   "date": "2026-12-31T23:46:39Z",
+   "fingerprint": "f958521a8646786201763c3a441b19b85911072af15b5ed3746ea6e6da8091f6",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "73122cd6f0bd66029f347711ddb1c31f2ec7d719",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "3f29246b775b"
+   "dependencies": "1aba8c7a7fb0"
   },
   "golden": {
    "format": 1,
    "unit": "golden",
    "status": "pass",
    "why": "1 view(s) as stored",
-   "date": "2026-12-26T18:23:37Z",
-   "fingerprint": "9d180da1ba72d86466302220a59a46945b526893d5b1705bfe7e5465d6f796d1",
-   "shellCommit": "e5939b927be67392c8cd1bfc35970b674c0579ad",
-   "moduleCommit": "5a62d0048e12a5b36fd7407491885d3c922dde88",
+   "date": "2026-12-31T23:46:39Z",
+   "fingerprint": "f958521a8646786201763c3a441b19b85911072af15b5ed3746ea6e6da8091f6",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "73122cd6f0bd66029f347711ddb1c31f2ec7d719",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "3f29246b775b"
+   "dependencies": "1aba8c7a7fb0"
   },
   "links": {
    "format": 1,
    "unit": "links",
    "status": "pass",
-   "why": "2 pages, 8 links, external skipped",
-   "date": "2026-12-26T18:23:36Z",
-   "fingerprint": "9d180da1ba72d86466302220a59a46945b526893d5b1705bfe7e5465d6f796d1",
-   "shellCommit": "e5939b927be67392c8cd1bfc35970b674c0579ad",
-   "moduleCommit": "5a62d0048e12a5b36fd7407491885d3c922dde88",
+   "why": "3 pages (built-in check: relative paths; no anchors, no outside hosts)",
+   "date": "2026-12-31T23:46:39Z",
+   "fingerprint": "f958521a8646786201763c3a441b19b85911072af15b5ed3746ea6e6da8091f6",
+   "shellCommit": "882f8b48904169ebe51fdf0a8711e92c3fc41209",
+   "moduleCommit": "73122cd6f0bd66029f347711ddb1c31f2ec7d719",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "3f29246b775b"
+   "dependencies": "1aba8c7a7fb0"
   },
   "rust": {
    "format": 1,
    "unit": "rust",
    "status": "skipped",
    "why": "--no-rust",
-   "date": "2026-12-26T18:23:36Z",
-   "fingerprint": "9d180da1ba72d86466302220a59a46945b526893d5b1705bfe7e5465d6f796d1",
-   "shellCommit": "e5939b927be67392c8cd1bfc35970b674c0579ad",
-   "moduleCommit": "5a62d0048e12a5b36fd7407491885d3c922dde88",
+   "date": "2026-12-31T19:44:43Z",
+   "fingerprint": "f958521a8646786201763c3a441b19b85911072af15b5ed3746ea6e6da8091f6",
+   "shellCommit": "d7595f9c8616b9f7eef14dcadcb651ff5351822b",
+   "moduleCommit": "73122cd6f0bd66029f347711ddb1c31f2ec7d719",
    "tools": {
     "node": "24.11",
     "chrome": "159",
     "vite": "8.3.8"
    },
-   "dependencies": "3f29246b775b"
+   "dependencies": "1aba8c7a7fb0"
   }
  },
  "sets": {
-  "3f29246b775b": [
+  "1aba8c7a7fb0": [
    "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/.github/workflows/links.yml",
    "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/LICENSE",
    "SUB MODULE - Placements.WBSps.ca/Places/SUB MODULE - PLACE.SWIMMING.WBSps.ca/NOTICE",
